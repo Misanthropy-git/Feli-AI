@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Danilo Felisarta Jr. — AI Automation Specialist</title>
+<meta name="description" content="Portfolio of Danilo Felisarta Jr., AI Automation Specialist — I spot manual busywork and build systems to eliminate it. Zapier, Make, n8n, GHL, HubSpot, Slack, AI agents."/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='16' fill='%230A0A0F'/><text x='50%' y='54%' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Inter' font-weight='700' font-size='13'>DF</text></svg>"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+<!-- Lenis Smooth Scroll CDN -->
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script>
+// prevent theme flash — read saved theme or system preference before paint
+(function(){
+  try{
+    var saved = localStorage.getItem('theme');
+    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var theme = saved ? saved : (prefersDark ? 'dark' : 'light');
+    document.documentElement.setAttribute('data-theme', theme);
+  }catch(e){}
+})();
+</script>
+</head>
+<body>
+
+<!-- Scroll Progress Indicator -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- NAV: Neuronix style pill -->
+<header class="nav-wrap" id="top">
+  <a class="brand" href="#hero"><span class="brand-mark">DF</span><span class="brand-text">DANILO FELISARTA</span></a>
+  <nav class="nav-pill" aria-label="Primary">
+    <a href="#solutions">Solutions</a>
+    <a href="#products">Products</a>
+    <a href="#benefits">Benefits</a>
+    <a href="#how">How it Works</a>
+    <a href="#work">Work</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <div class="nav-right">
+    <a class="btn btn-dark nav-cta" href="https://airtable.com/apphFzdD93n1nBKro/pag1WgE30W09Te9GX/form" target="_blank" rel="noopener">Get Started</a>
+    <a class="btn btn-ghost nav-secondary" href="#contact">Book a Demo</a>
+    <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false" title="Toggle theme">
+      <span class="theme-icon sun" aria-hidden="true">☀</span>
+      <span class="theme-icon moon" aria-hidden="true">◐</span>
+    </button>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#solutions">Solutions</a>
+  <a href="#products">Products</a>
+  <a href="#benefits">Benefits</a>
+  <a href="#how">How it Works</a>
+  <a href="#work">Work</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contact">Contact</a>
+  <button id="themeToggleMobile" class="btn btn-ghost wfull" type="button" aria-label="Toggle theme">Toggle theme ◐</button>
+  <a class="btn btn-dark" href="https://airtable.com/apphFzdD93n1nBKro/pag1WgE30W09Te9GX/form" target="_blank" rel="noopener">Get Started ↗</a>
+</div>
+
+<!-- HERO: Neuronix centered hero -->
+<section class="hero" id="hero">
+  <canvas id="neuralCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <div class="pill-new reveal">✦ &nbsp; New — Automation audit for agencies now available</div>
+    <h1 class="hero-title reveal">The future of your <span class="serif-italic">AI workflow</span><br/>starts here</h1>
+    <p class="hero-sub reveal">From automation to AI agents, everything you need to run smarter ops lives here — organized, optimized, and effortless. I spot manual busywork and build systems to eliminate it.</p>
+    <div class="hero-ctas reveal">
+      <a class="btn btn-dark btn-lg" href="#work">Get Started</a>
+      <a class="btn btn-ghost btn-lg" href="https://airtable.com/apphFzdD93n1nBKro/pag1WgE30W09Te9GX/form" target="_blank" rel="noopener">Book a Demo ↗</a>
+    </div>
+    <div class="hero-meta reveal">
+      <div class="hero-person">
+        <span class="hero-name">Danilo Felisarta Jr.</span>
+        <span class="hero-role">AI Automation Specialist • 4+ years • Las Piñas, PH — Remote worldwide</span>
+      </div>
+      <div class="hero-contact-mini">
+        <a href="mailto:danilofelisarta@gmail.com">danilofelisarta@gmail.com</a>
+        <span>•</span>
+        <a href="tel:+639560598789">+63 956 059 8789</a>
+      </div>
+    </div>
+    <!-- Hero 3D AI Automation Architecture Showcase -->
+    <div class="hero-showcase reveal">
+      <img src="assets/ai-hero-scene.svg" alt="Neuronix AI Automation Orchestrator Hub and Connected Agent Microservices" loading="lazy"/>
+    </div>
+  </div>
+  <!-- Trusted bar like Neuronix -->
+  <div class="trusted reveal">
+    <div class="container trusted-inner">
+      <span class="trusted-label">Trusted stack:</span>
+      <div class="trusted-logos">
+        <span>Zapier</span><i>•</i><span>Make</span><i>•</i><span>n8n</span><i>•</i><span>GoHighLevel</span><i>•</i><span>HubSpot</span><i>•</i><span>Slack</span><i>•</i><span>Gemini</span><i>•</i><span>Claude</span><i>•</i><span>Airtable</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack">
+    <span>ZAPIER</span><em>✦</em><span>MAKE</span><em>✦</em><span>N8N</span><em>✦</em><span>GO HIGH LEVEL</span><em>✦</em><span>HUBSPOT</span><em>✦</em><span>SLACK</span><em>✦</em><span>NOTION</span><em>✦</em><span>AIRTABLE</span><em>✦</em><span>CLAUDE</span><em>✦</em><span>CHATGPT</span><em>✦</em><span>GEMINI</span><em>✦</em><span>ZENDESK</span><em>✦</em><span>XERO</span><em>✦</em><span>ASANA</span><em>✦</em>
+  </div>
+</div>
+
+<!-- SMARTER SOLUTIONS: 4 cards like Neuronix -->
+<section class="section container" id="solutions">
+  <div class="section-head center reveal">
+    <span class="eyebrow">Smarter Solutions</span>
+    <h2>The AI-powered platform for <span class="serif-italic">smarter operations</span></h2>
+    <p class="section-sub">I bring your tools, workflows, and data into one intelligent ecosystem — so ops runs itself.</p>
+  </div>
+  <div class="solutions-grid reveal">
+    <article class="sol-card">
+      <div class="sol-icon">◈</div>
+      <h6>Strategic Intelligence</h6>
+      <p>Turn form fills and scattered leads into scored, enriched profiles with Apollo + AI — know who to call first.</p>
+    </article>
+    <article class="sol-card">
+      <div class="sol-icon">◎</div>
+      <h6>Operational Clarity</h6>
+      <p>Bring structure to workflows with a unified system. Sheets, Asana, Xero and Slack — all in sync, no manual exports.</p>
+    </article>
+    <article class="sol-card">
+      <div class="sol-icon">⬢</div>
+      <h6>Connected Ecosystem</h6>
+      <p>Link your tools, teams, and data into a single streamlined network. Zapier, Make or n8n as the glue.</p>
+    </article>
+    <article class="sol-card">
+      <div class="sol-icon">▲</div>
+      <h6>Growth Acceleration</h6>
+      <p>AI agents in Slack and Messenger that reply, route and create — reducing friction and supporting sustainable growth.</p>
+    </article>
+  </div>
+</section>
+
+<!-- PRODUCT OVERVIEW: 3 feature blocks -->
+<section class="section product" id="products">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Product Overview</span>
+      <h2>See what automation can do for you and how it elevates every part of your workflow</h2>
+    </div>
+    <div class="product-grid">
+      <article class="product-card reveal">
+        <div class="product-text">
+          <h3>Turn raw, unstructured data into clear, <span class="serif-italic">actionable intelligence</span></h3>
+          <p>Apollo enriches every lead with company size, age and industry, scores priority, then routes high-value leads to Slack and sends a personalized email — in seconds.</p>
+          <a href="#work" class="text-link" data-open="1">Explore lead enrichment →</a>
+        </div>
+        <div class="product-media"><img src="assets/ai-data-intelligence.svg" alt="AI Lead enrichment & intelligence overview" loading="lazy"/></div>
+      </article>
+      <article class="product-card reverse reveal">
+        <div class="product-media"><img src="assets/ai-workflow-pipeline.svg" alt="AI Workflow pipeline architecture" loading="lazy"/></div>
+        <div class="product-text">
+          <h3>Automate your operations with <span class="serif-italic">precision and control</span></h3>
+          <p>When an Asana task completes, Xero transactions are pulled, logged to Sheets, packaged as CSV and pinned back to the task — audit-ready without manual work.</p>
+          <a href="#work" class="text-link" data-open="2">See finance ops →</a>
+        </div>
+      </article>
+      <article class="product-card reveal">
+        <div class="product-text">
+          <h3>Bring all your tools & datasets together in <span class="serif-italic">perfect alignment</span></h3>
+          <p>Teammates chat in Slack, the AI agent reads/writes Sheets inventory and replies in-thread. One natural language interface for your whole inventory.</p>
+          <a href="#work" class="text-link" data-open="3">View Slack agent →</a>
+        </div>
+        <div class="product-media"><img src="assets/ai-agent-network.svg" alt="Slack AI agent and autonomous network" loading="lazy"/></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- KEY BENEFITS: tabs -->
+<section class="section container" id="benefits">
+  <div class="section-head center reveal">
+    <span class="eyebrow">Key Benefits</span>
+    <h2>Unlock the core advantages</h2>
+    <div class="benefit-tabs" role="tablist">
+      <button class="tab active" data-tab="1">Clear Intelligence</button>
+      <button class="tab" data-tab="2">Smooth Workflows</button>
+      <button class="tab" data-tab="3">Future Insight</button>
+    </div>
+  </div>
+  <div class="benefit-panels reveal">
+    <div class="benefit-panel active" data-panel="1">
+      <div class="benefit-text">
+        <h3>Smarter insights at every step</h3>
+        <p>Turn scattered information into structured, actionable intelligence. Apollo + AI enrichment gives you a clear view of every lead, instantly scored and routed.</p>
+        <ul><li>Instant firmographic enrichment</li><li>Priority scoring by size & age</li><li>Slack alerts + personalized email</li></ul>
+      </div>
+      <div class="benefit-media"><img src="assets/ai-data-intelligence.svg" alt="Clear Intelligence AI Architecture" loading="lazy"/></div>
+    </div>
+    <div class="benefit-panel" data-panel="2">
+      <div class="benefit-text">
+        <h3>Automate work without the chaos</h3>
+        <p>From repetitive tasks to complex processes, automations keep everything moving smoothly so you can focus on strategy, not manual work.</p>
+        <ul><li>Zapier / Make / n8n with error handling</li><li>Xero → Sheets → CSV pipeline</li><li>SOP + Loom handoff</li></ul>
+      </div>
+      <div class="benefit-media"><img src="assets/ai-workflow-pipeline.svg" alt="Smooth Workflows Pipeline" loading="lazy"/></div>
+    </div>
+    <div class="benefit-panel" data-panel="3">
+      <div class="benefit-text">
+        <h3>Predict what's next before it happens</h3>
+        <p>Slack AI agents and grounded Messenger bots act as forward-looking assistants — handling queries, creating docs and drafting outreach before you even ask.</p>
+        <ul><li>24/7 grounded answers from your docs</li><li>Slack-triggered job scraping + resume tailoring</li><li>Veo video generation on demand</li></ul>
+      </div>
+      <div class="benefit-media"><img src="assets/ai-content-generator.svg" alt="Multimodal AI Content Engine" loading="lazy"/></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS: 4 steps -->
+<section class="section how" id="how">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">How it Works</span>
+      <h2>The smarter way ops gets done</h2>
+      <p class="section-sub">Lean and collaborative — your idea goes from audit to launch without the chaos.</p>
+    </div>
+    <div class="how-grid reveal">
+      <div class="how-step">
+        <span class="how-num">01</span>
+        <h6>Connect Your Data</h6>
+        <p>We gather the tools, files and sources you already use. Seamless integrations — your info flows into one intelligent workspace.</p>
+      </div>
+      <div class="how-step">
+        <span class="how-num">02</span>
+        <h6>Understand & Organize</h6>
+        <p>I analyze inputs, identify patterns and map relationships. Scattered apps become structured, searchable and easy to understand.</p>
+      </div>
+      <div class="how-step">
+        <span class="how-num">03</span>
+        <h6>Automate Your Workflow</h6>
+        <p>Intelligent workflows tailored to your needs. Routine tasks and complex sequences run automatically — consistent, documented, handed off.</p>
+      </div>
+      <div class="how-step">
+        <span class="how-num">04</span>
+        <h6>Get Predictive Insights</h6>
+        <p>Finally, data turns into forward-looking help — Slack agents that update inventory, bots that answer, scrapers that tailor resumes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTEGRATION / STACK -->
+<section class="section container" id="stack">
+  <div class="section-head center reveal">
+    <span class="eyebrow">Integration</span>
+    <h2>Seamless integrations that just work</h2>
+    <p class="section-sub">Zapier • Make • n8n • GHL • HubSpot • Slack • Notion • Airtable • Gemini • Claude • GPT</p>
+    <a class="btn btn-dark" href="#contact">Get Started</a>
+  </div>
+  <div class="stack-table reveal">
+    <div class="stack-row"><span class="stack-cat">Automation</span><span class="stack-items">Zapier · Make (Integromat) · n8n</span><span class="stack-link">Workflows →</span></div>
+    <div class="stack-row"><span class="stack-cat">CRM & Marketing</span><span class="stack-items">GoHighLevel · HubSpot · Zendesk</span><span class="stack-link">Pipelines →</span></div>
+    <div class="stack-row"><span class="stack-cat">Productivity & Collaboration</span><span class="stack-items">Slack · Notion · Microsoft Teams · Lark</span><span class="stack-link">Hand-offs →</span></div>
+    <div class="stack-row"><span class="stack-cat">AI Tools</span><span class="stack-items">Claude · ChatGPT · Gemini</span><span class="stack-link">Agents →</span></div>
+    <div class="stack-row"><span class="stack-cat">Office & Data</span><span class="stack-items">Excel · Google Sheets · Airtable</span><span class="stack-link">Reporting →</span></div>
+  </div>
+  <div class="about-mini reveal">
+    <p class="big-reveal" data-split>I help founders and teams get hours back every week. With 4+ years across content moderation, customer support and team leadership, I've learned where work slows down — and how to automate it away.</p>
+    <div class="stats">
+      <div class="stat"><span class="stat-label">Years Experience</span><span class="stat-num">4+</span></div>
+      <div class="stat"><span class="stat-label">Workflows Shipped</span><span class="stat-num">8+</span></div>
+      <div class="stat"><span class="stat-label">Tools & Platforms</span><span class="stat-num">15+</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS / WORK — FILTER + INLINE MODAL (no redirects) -->
+<section class="section projects" id="work">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Featured Work</span>
+      <h2>Real workflows, <span class="serif-italic">real impact</span></h2>
+      <p class="section-sub">Browse 8 real automations I've built. Filter by platform or open any card to see the full workflow — no external links, everything inline.</p>
+    </div>
+    <div class="filter-row reveal" role="group" aria-label="Filter by platform">
+      <button class="filter-btn active" data-filter="All">All</button>
+      <button class="filter-btn" data-filter="Zapier">Zapier</button>
+      <button class="filter-btn" data-filter="Make">Make</button>
+      <button class="filter-btn" data-filter="n8n">n8n</button>
+      <button class="filter-btn" data-filter="GHL">GHL</button>
+    </div>
+  </div>
+
+  <!-- Featured top 3 large cards -->
+  <div class="case-list container-wide reveal" id="caseList">
+    <!-- injected by JS -->
+  </div>
+
+  <!-- Secondary grid -->
+  <div class="proj-grid container-wide reveal" id="projGrid">
+    <!-- injected by JS -->
+  </div>
+</section>
+
+<!-- PRICING: Neuronix 3 tiers mapped to Danilo services -->
+<section class="section pricing" id="pricing">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Pricings</span>
+      <h2>Transparent pricing designed to scale with your vision</h2>
+      <div class="billing-toggle"><span class="billing-active">One-time build</span> <span class="billing-muted">+ optional retainer</span></div>
+    </div>
+    <div class="pricing-grid reveal">
+      <div class="price-card">
+        <h6>Starter</h6>
+        <div class="price"><span>$299</span><em>/workflow</em></div>
+        <p class="price-desc">Begin your automation journey — one workflow, no commitment.</p>
+        <a class="btn btn-ghost wfull" href="https://airtable.com/apphFzdD93n1nBKro/pag1WgE30W09Te9GX/form" target="_blank" rel="noopener">Get Started</a>
+        <ul>
+          <li>Single Zap / Make / n8n workflow</li>
+          <li>Up to 3 apps connected</li>
+          <li>Basic error handling</li>
+          <li>SOP + Loom handoff</li>
+          <li>7-day support</li>
+        </ul>
+      </div>
+      <div class="price-card popular">
+        <div class="popular-badge">Popular</div>
+        <h6>Growth</h6>
+        <div class="price"><span>$599</span><em>/bundle</em></div>
+        <p class="price-desc">Unlock advanced intelligence — 2 workflows + CRM sync.</p>
+        <a class="btn btn-dark wfull" href="https://airtable.com/apphFzdD93n1nBKro/pag1WgE30W09Te9GX/form" target="_blank" rel="noopener">Get Started</a>
+        <ul>
+          <li>2 workflows + AI step</li>
+          <li>CRM pipeline (GHL/HubSpot)</li>
+          <li>Priority task automation</li>
+          <li>Slack & sheet integrations</li>
+          <li>14-day support + iteration</li>
+        </ul>
+      </div>
+      <div class="price-card">
+        <h6>Pro</h6>
+        <div class="price"><span>$1,199</span><em>/system</em></div>
+        <p class="price-desc">Full-scale AI power — agents, bots & ops suites for growing teams.</p>
+        <a class="btn btn-ghost wfull" href="https://airtable.com/apphFzdD93n1nBKro/pag1WgE30W09Te9GX/form" target="_blank" rel="noopener">Get Started</a>
+        <ul>
+          <li>Unlimited ops automation</li>
+          <li>Slack AI agent + KB bot</li>
+          <li>Full data suite (Xero/Sheets/CSV)</li>
+          <li>Advanced controls & logging</li>
+          <li>30-day support + retainer option</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY ME vs OTHER TOOLS -->
+<section class="section container compare" id="compare">
+  <div class="section-head center reveal">
+    <span class="eyebrow">Why This Outperforms</span>
+    <h2>Why this beats <span class="serif-italic">traditional tools</span></h2>
+  </div>
+  <div class="compare-grid reveal">
+    <div class="compare-col muted">
+      <h6>Other Tools / Generalist VAs</h6>
+      <ul>
+        <li>Limited connections</li>
+        <li>Basic triggers</li>
+        <li>Generic reports</li>
+        <li>Static playbooks</li>
+        <li>Isolated workspaces</li>
+        <li>Complicated setup</li>
+        <li>Struggle with growth</li>
+      </ul>
+    </div>
+    <div class="compare-col dark">
+      <h6>Automate with Feli</h6>
+      <ul>
+        <li>All your data in one seamless hub</li>
+        <li>Workflows that adapt as you work</li>
+        <li>Real intelligence made for action</li>
+        <li>Forecasting that evolves with data</li>
+        <li>Real-time teamwork with sharing</li>
+        <li>Quick start & intuitive handoff</li>
+        <li>Built to scale with your team</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonials">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Testimonials</span>
+      <h2>What people say</h2>
+    </div>
+    <div class="testi-grid reveal">
+      <figure class="testi"><blockquote>The automation features alone are worth every penny. It feels like someone took all the boring tasks off my plate.</blockquote><figcaption><strong>Mason Walker</strong> — Team Lead</figcaption></figure>
+      <figure class="testi"><blockquote>Our team adopted it instantly. The way it organizes and structures information makes even big projects feel manageable again.</blockquote><figcaption><strong>Ava Thompson</strong> — Project Coordinator</figcaption></figure>
+      <figure class="testi"><blockquote>We cut our manual work almost in half. The automation is crazy good — reliable, smooth, and actually helpful.</blockquote><figcaption><strong>Ethan Brooks</strong> — Operations Lead</figcaption></figure>
+      <figure class="testi"><blockquote>I love how quickly it adapts. You can literally see improvements — more accuracy, smarter insights, deeper connections.</blockquote><figcaption><strong>Noah Collins</strong> — AI Analyst</figcaption></figure>
+      <figure class="testi"><blockquote>Simple, fast, and surprisingly powerful. Exactly what we needed.</blockquote><figcaption><strong>Liam Hayes</strong> — Customer Success</figcaption></figure>
+      <figure class="testi"><blockquote>The predictions we get have changed the way we plan. It genuinely feels like an edge.</blockquote><figcaption><strong>Sophia Mitchell</strong> — Data Strategist</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section container faq" id="faq">
+  <div class="section-head center reveal">
+    <span class="eyebrow">FAQs</span>
+    <h2><span class="serif-italic">Questions,</span> answered</h2>
+    <p class="section-sub">Still got questions? Reach out — I reply within 24h.</p>
+    <a class="btn btn-ghost" href="mailto:danilofelisarta@gmail.com">Email us</a>
+  </div>
+  <div class="faq-list reveal">
+    <details open><summary>How fast can you automate one of our processes?<span class="toggle"></span></summary><p>Most single workflows go live within 1–2 weeks. Bigger multi-step systems with AI components typically take 2–4 weeks depending on testing and approvals.</p></details>
+    <details><summary>Which tools do you build in?<span class="toggle"></span></summary><p>Primarily Zapier, Make and n8n for orchestration; GoHighLevel, HubSpot and Zendesk for CRM; Claude, ChatGPT and Gemini for AI steps; plus Slack, Notion, Airtable and Google Workspace.</p></details>
+    <details><summary>Can you work with our existing stack?<span class="toggle"></span></summary><p>Yes — I adapt to what you already use. Part of discovery is mapping your current tools and designing around them rather than forcing a migration.</p></details>
+    <details><summary>Do you offer ongoing support after launch?<span class="toggle"></span></summary><p>Absolutely. Monitoring, troubleshooting and iteration retainers so automations keep pace as your process evolves — plus documentation and training.</p></details>
+    <details><summary>How do we get started?<span class="toggle"></span></summary><p>Send a message via the form or Airtable intake. We'll hop on a short call, walk through your workflows, and I'll come back with a scope and plan.</p></details>
+    <details><summary>Do I need technical skills to work with you?<span class="toggle"></span></summary><p>Not at all. I handle audit, mapping, building, QA and handoff with SOP + Loom. You get a system that runs itself.</p></details>
+  </div>
+</section>
+
+<!-- NEWSLETTER / CONTACT -->
+<section class="section container contact" id="contact">
+  <div class="newsletter reveal">
+    <h2>Unlock smarter workflows every week</h2>
+    <p>Ready to eliminate busywork? Let's discuss how we can work together.</p>
+    <form class="newsletter-form" id="newsletterForm"><input type="email" placeholder="Enter your email" required/><button class="btn btn-dark" type="submit">Subscribe</button></form>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-intro reveal">
+      <span class="eyebrow">Let's Talk</span>
+      <h2>Your next <span class="serif-italic">automation</span></h2>
+      <p class="section-sub left">Tell me what's slowing you down — I'll map it and tell you exactly what to automate first.</p>
+      <div class="contact-lines">
+        <a href="mailto:danilofelisarta@gmail.com"><b>Email</b> danilofelisarta@gmail.com</a>
+        <a href="tel:+639560598789"><b>Phone</b> +63 956 059 8789</a>
+        <span><b>Location</b> Las Piñas City, Philippines</span>
+      </div>
+      <div class="contact-btns">
+        <a class="btn btn-dark" href="https://airtable.com/apphFzdD93n1nBKro/pag1WgE30W09Te9GX/form" target="_blank" rel="noopener">Hire via Airtable ↗</a>
+        <a class="btn btn-ghost" href="assets/DaniloFelisarta_Resume.pdf" download>Download Resume ↓</a>
+      </div>
+    </div>
+    <form class="contact-form reveal" id="contactForm">
+      <label>Your Name<input type="text" name="name" placeholder="Juan Dela Cruz" required/></label>
+      <label>Your Email<input type="email" name="email" placeholder="you@company.com" required/></label>
+      <label>More About The Project<textarea name="message" rows="4" placeholder="What busywork should disappear?" required></textarea></label>
+      <button class="btn btn-dark" type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-top">
+    <div class="f-block">
+      <span class="f-label">Location</span>
+      <p>Las Piñas City,<br/>Philippines</p>
+    </div>
+    <div class="f-block">
+      <span class="f-label">Contact</span>
+      <p><a href="mailto:danilofelisarta@gmail.com">danilofelisarta@gmail.com</a><br/><a href="tel:+639560598789">+63 956 059 8789</a></p>
+    </div>
+    <nav class="f-links" aria-label="Footer">
+      <a href="#solutions">Solutions</a>
+      <a href="#products">Products</a>
+      <a href="#work">Work</a>
+      <a href="#pricing">Pricing</a>
+    </nav>
+    <div class="f-socials">
+      <a href="mailto:danilofelisarta@gmail.com">Email ↗</a>
+      <a href="https://airtable.com/apphFzdD93n1nBKro/pag1WgE30W09Te9GX/form" target="_blank" rel="noopener">Airtable ↗</a>
+      <a href="#work">View Workflows ↗</a>
+    </div>
+  </div>
+  <div class="wordmark" aria-hidden="true">DANILO FELISARTA</div>
+  <div class="container footer-bar">
+    <span>© 2026 Danilo Felisarta Jr. All rights reserved.</span>
+    <a class="back-top" href="#hero">Back to Top <span class="arrow-circle">↑</span></a>
+  </div>
+</footer>
+
+<!-- WORKFLOW MODAL (inline, no redirect) -->
+<div class="modal" id="workflowModal" aria-hidden="true">
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+  <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-x" id="modalClose" aria-label="Close">✕</button>
+    <div class="modal-left">
+      <img id="modalImg" src="" alt="" loading="lazy"/>
+    </div>
+    <div class="modal-right">
+      <h2 id="modalTitle"></h2>
+      <div class="modal-flow" id="modalFlow"></div>
+      <p class="modal-flowDesc" id="modalFlowDesc"></p>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-capHead"><span>🗂️</span><h3 id="modalCapHead"></h3></div>
+      <p class="modal-capIntro" id="modalCapIntro"></p>
+      <div class="modal-stages" id="modalStages"></div>
+      <div class="modal-tags" id="modalTags"></div>
+      <div class="modal-result" id="modalResult"></div>
+      <div class="modal-actions">
+        <a class="btn btn-dark" href="https://airtable.com/apphFzdD93n1nBKro/pag1WgE30W09Te9GX/form" target="_blank" rel="noopener">Hire me to build this →</a>
+        <button class="btn btn-ghost" id="modalClose2">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

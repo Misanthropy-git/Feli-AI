@@ -1,0 +1,73 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0b12"/>
+      <stop offset="100%" stop-color="#141628"/>
+    </linearGradient>
+    <linearGradient id="accentG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <filter id="fGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="480" rx="20" fill="url(#pBg)"/>
+  <rect width="800" height="480" rx="20" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+
+  <!-- Pipeline Stepper Track -->
+  <path d="M 120 240 L 680 240" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 120 240 L 480 240" stroke="url(#accentG)" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Branching paths -->
+  <path d="M 380 240 C 430 240, 450 140, 560 140 L 680 140" stroke="#8b5cf6" stroke-width="2.5" stroke-dasharray="5 5" fill="none" opacity="0.8"/>
+  <path d="M 380 240 C 430 240, 450 340, 560 340 L 680 340" stroke="#ec4899" stroke-width="2.5" stroke-dasharray="5 5" fill="none" opacity="0.8"/>
+
+  <!-- Step 1: Input -->
+  <g transform="translate(120, 240)">
+    <circle r="36" fill="#1e293b" stroke="#38bdf8" stroke-width="2" filter="url(#fGlow)"/>
+    <text y="5" text-anchor="middle" fill="#38bdf8" font-family="Inter, sans-serif" font-size="20">⚡</text>
+    <text y="60" text-anchor="middle" fill="#f8fafc" font-family="Inter, sans-serif" font-size="13" font-weight="700">Webhook Trigger</text>
+    <text y="78" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11">Form / Event</text>
+  </g>
+
+  <!-- Step 2: AI Parse & Extract -->
+  <g transform="translate(290, 240)">
+    <circle r="36" fill="#1e293b" stroke="#818cf8" stroke-width="2" filter="url(#fGlow)"/>
+    <text y="5" text-anchor="middle" fill="#818cf8" font-family="Inter, sans-serif" font-size="20">🧠</text>
+    <text y="60" text-anchor="middle" fill="#f8fafc" font-family="Inter, sans-serif" font-size="13" font-weight="700">AI Parser</text>
+    <text y="78" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11">Gemini / Claude</text>
+  </g>
+
+  <!-- Step 3: Decision Engine -->
+  <g transform="translate(460, 240)">
+    <circle r="40" fill="#1e1b4b" stroke="url(#accentG)" stroke-width="2.5" filter="url(#fGlow)"/>
+    <text y="6" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="22">❖</text>
+    <text y="64" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="13" font-weight="800">Logic Router</text>
+    <text y="82" text-anchor="middle" fill="#c084fc" font-family="Inter, sans-serif" font-size="11">Dynamic Branching</text>
+  </g>
+
+  <!-- Branch High: Instant Action -->
+  <g transform="translate(640, 140)">
+    <rect x="-60" y="-30" width="120" height="60" rx="14" fill="#181828" stroke="#8b5cf6" stroke-width="1.5"/>
+    <text y="-5" text-anchor="middle" fill="#f8fafc" font-family="Inter, sans-serif" font-size="12" font-weight="700">Priority Sync</text>
+    <text y="14" text-anchor="middle" fill="#a78bfa" font-family="Inter, sans-serif" font-size="10">Slack + CRM Alert</text>
+  </g>
+
+  <!-- Branch Mid: Main Action -->
+  <g transform="translate(640, 240)">
+    <rect x="-60" y="-30" width="120" height="60" rx="14" fill="#181828" stroke="#38bdf8" stroke-width="1.5"/>
+    <text y="-5" text-anchor="middle" fill="#f8fafc" font-family="Inter, sans-serif" font-size="12" font-weight="700">Data Pipeline</text>
+    <text y="14" text-anchor="middle" fill="#38bdf8" font-family="Inter, sans-serif" font-size="10">Sheets + Xero</text>
+  </g>
+
+  <!-- Branch Low: Async Action -->
+  <g transform="translate(640, 340)">
+    <rect x="-60" y="-30" width="120" height="60" rx="14" fill="#181828" stroke="#ec4899" stroke-width="1.5"/>
+    <text y="-5" text-anchor="middle" fill="#f8fafc" font-family="Inter, sans-serif" font-size="12" font-weight="700">Email Campaign</text>
+    <text y="14" text-anchor="middle" fill="#f472b6" font-family="Inter, sans-serif" font-size="10">Personalized AI Outreach</text>
+  </g>
+</svg>

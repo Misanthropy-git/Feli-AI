@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304 304" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#777"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- AI chip -->
+  <rect x="92" y="92" width="120" height="120" rx="26" fill="#101010" stroke="#8a8a8a" stroke-width="1.5"/>
+  <rect x="112" y="112" width="80" height="80" rx="18" fill="none" stroke="#3f3f3f" stroke-width="1.2"/>
+  <!-- pins -->
+  <g stroke="#5a5a5a" stroke-width="1.6" stroke-linecap="round">
+    <path d="M116 74 v18 M138 74 v18 M160 74 v18 M182 74 v18"/>
+    <path d="M116 212 v18 M138 212 v18 M160 212 v18 M182 212 v18"/>
+    <path d="M74 116 h18 M74 138 h18 M74 160 h18 M74 182 h18"/>
+    <path d="M212 116 h18 M212 138 h18 M212 160 h18 M212 182 h18"/>
+  </g>
+  <!-- spark -->
+  <path d="M158 118 l10 26 26 10 -26 10 -10 26 -10 -26 -26 -10 26 -10 z" fill="url(#g1)" filter="url(#glow)"/>
+  <!-- orbit nodes -->
+  <circle cx="62" cy="62" r="5" fill="none" stroke="#6e6e6e" stroke-width="1.5"/>
+  <circle cx="244" cy="70" r="3.5" fill="#3d3d3d"/>
+  <circle cx="250" cy="236" r="5" fill="none" stroke="#6e6e6e" stroke-width="1.5"/>
+  <circle cx="54" cy="238" r="3.5" fill="#3d3d3d"/>
+</svg>

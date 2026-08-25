@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304 304" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#777"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- pipeline funnel -->
+  <path d="M46 64 h212 l-78 104 v76 l-56 28 v-104 z" fill="#101010" stroke="#8a8a8a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M78 88 h148 M100 112 h104 M118 136 h68" stroke="#4a4a4a" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- lead dot dropping through -->
+  <circle cx="152" cy="176" r="9" fill="#161616" stroke="#cfcfcf" stroke-width="1.6" filter="url(#glow)"/>
+  <!-- sorted outcomes -->
+  <g stroke-linecap="round" stroke-width="2">
+    <path d="M132 232 h40" stroke="#5a5a5a"/>
+    <path d="M124 250 h56" stroke="#4a4a4a"/>
+  </g>
+  <path d="M196 214 l10 10 18 -20" stroke="url(#g1)" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+  <!-- ambient -->
+  <circle cx="252" cy="60" r="3" fill="#3d3d3d"/><circle cx="52" cy="252" r="3" fill="#3d3d3d"/>
+</svg>

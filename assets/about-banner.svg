@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 443" fill="none">
+  <defs>
+    <linearGradient id="wg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#6f6f6f"/>
+    </linearGradient>
+    <linearGradient id="wire" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3a3a3a"/><stop offset=".5" stop-color="#9a9a9a"/><stop offset="1" stop-color="#3a3a3a"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".14"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <ellipse cx="660" cy="222" rx="640" ry="200" fill="url(#halo)"/>
+
+  <!-- flow wire -->
+  <path d="M120 222 H 420 M520 222 H 800 M900 222 H 1180" stroke="url(#wire)" stroke-width="2" stroke-dasharray="4 10"/>
+
+  <!-- TRIGGER -->
+  <g>
+    <rect x="30" y="162" width="90" height="120" rx="20" fill="#0d0d0d" stroke="#565656" stroke-width="1.4"/>
+    <circle cx="75" cy="204" r="17" fill="#131313" stroke="#8a8a8a" stroke-width="1.4"/>
+    <path d="M78 192 l-9 14 h7.5 l-3.5 11 10.5 -14.5 h-7.5 z" fill="url(#wg)"/>
+    <text x="75" y="252" text-anchor="middle" font-family="Inter, Arial" font-size="12" letter-spacing="2" fill="#8a8a8a">TRIGGER</text>
+  </g>
+
+  <!-- ENRICH -->
+  <g>
+    <rect x="420" y="142" width="100" height="160" rx="22" fill="#0d0d0d" stroke="#565656" stroke-width="1.4"/>
+    <rect x="446" y="176" width="48" height="48" rx="12" fill="none" stroke="#8a8a8a" stroke-width="1.4"/>
+    <path d="M470 186 l5.5 13 13 5.5 -13 5.5 -5.5 13 -5.5 -13 -13 -5.5 13 -5.5 z" fill="url(#wg)" filter="url(#soft)"/>
+    <text x="470" y="262" text-anchor="middle" font-family="Inter, Arial" font-size="12" letter-spacing="2" fill="#8a8a8a">ENRICH</text>
+  </g>
+
+  <!-- SCORE -->
+  <g>
+    <rect x="800" y="142" width="100" height="160" rx="22" fill="#0d0d0d" stroke="#565656" stroke-width="1.4"/>
+    <path d="M826 262 l22 -34 16 18 12 -40 12 56" stroke="url(#wg)" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="850" cy="228" r="3" fill="#bdbdbd"/><circle cx="866" cy="246" r="3" fill="#bdbdbd"/><circle cx="878" cy="206" r="3" fill="#bdbdbd"/>
+    <text x="850" y="290" text-anchor="middle" font-family="Inter, Arial" font-size="12" letter-spacing="2" fill="#8a8a8a">SCORE</text>
+  </g>
+
+  <!-- ROUTE -->
+  <g>
+    <rect x="1180" y="162" width="110" height="120" rx="20" fill="#0d0d0d" stroke="#565656" stroke-width="1.4"/>
+    <path d="M1212 198 h46 m-9 -8 9 8 -9 8" stroke="url(#wg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1212 226 h46 m-9 -8 9 8 -9 8" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1212 254 h46 m-9 -8 9 8 -9 8" stroke="#3f3f3f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1235" y="300" text-anchor="middle" font-family="Inter, Arial" font-size="12" letter-spacing="2" fill="#8a8a8a">ROUTE</text>
+  </g>
+
+  <!-- floating chips -->
+  <g font-family="Inter, Arial" font-size="12" fill="#9a9a9a">
+    <rect x="240" y="86" width="118" height="34" rx="17" fill="#111" stroke="#333"/><text x="299" y="107" text-anchor="middle">Zapier</text>
+    <rect x="620" y="70" width="98" height="34" rx="17" fill="#111" stroke="#333"/><text x="669" y="91" text-anchor="middle">n8n</text>
+    <rect x="960" y="86" width="118" height="34" rx="17" fill="#111" stroke="#333"/><text x="1019" y="107" text-anchor="middle">Make</text>
+    <rect x="360" y="352" width="140" height="34" rx="17" fill="#111" stroke="#333"/><text x="430" y="373" text-anchor="middle">Slack</text>
+    <rect x="700" y="360" width="150" height="34" rx="17" fill="#111" stroke="#333"/><text x="775" y="381" text-anchor="middle">G-Sheets</text>
+    <rect x="1020" y="340" width="130" height="34" rx="17" fill="#111" stroke="#333"/><text x="1085" y="361" text-anchor="middle">Gemini</text>
+  </g>
+
+  <!-- ambient dots -->
+  <circle cx="180" cy="320" r="3" fill="#2e2e2e"/><circle cx="560" cy="330" r="3" fill="#2e2e2e"/>
+  <circle cx="900" cy="90" r="3" fill="#2e2e2e"/><circle cx="1140" cy="120" r="2.5" fill="#2e2e2e"/>
+</svg>

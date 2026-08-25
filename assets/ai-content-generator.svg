@@ -1,0 +1,84 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="cBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0814"/>
+      <stop offset="100%" stop-color="#190d2e"/>
+    </linearGradient>
+    <linearGradient id="mediaG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="480" rx="20" fill="url(#cBg)"/>
+  <rect width="800" height="480" rx="20" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+
+  <!-- Left: Raw Video Input Container -->
+  <g transform="translate(60, 90)">
+    <rect width="260" height="300" rx="16" fill="#171226" stroke="rgba(236, 72, 153, 0.3)" stroke-width="1.5"/>
+    <rect x="20" y="20" width="220" height="140" rx="10" fill="#0d0a17"/>
+    <!-- Play Icon -->
+    <circle cx="130" cy="90" r="24" fill="url(#mediaG)"/>
+    <polygon points="124,78 142,90 124,102" fill="#ffffff"/>
+    
+    <text x="20" y="190" fill="#f472b6" font-family="Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="0.08em">SOURCE MEDIA (MP4)</text>
+    <text x="20" y="210" fill="#f8fafc" font-family="Inter, sans-serif" font-size="13" font-weight="600">Product_Demo_4k.mp4</text>
+    
+    <rect x="20" y="235" width="220" height="36" rx="8" fill="#24193d"/>
+    <text x="32" y="258" fill="#c084fc" font-family="Inter, sans-serif" font-size="11">🤖 AI Audio Transcription: 100%</text>
+  </g>
+
+  <!-- Central Transformation Beam -->
+  <g transform="translate(350, 210)">
+    <path d="M 0 30 C 40 30, 40 30, 80 30" stroke="url(#mediaG)" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="40" cy="30" r="16" fill="#2e1065" stroke="#ec4899" stroke-width="1.5"/>
+    <text x="40" y="34" text-anchor="middle" fill="#f472b6" font-family="Inter, sans-serif" font-size="12" font-weight="800">AI</text>
+  </g>
+
+  <!-- Right: Generated Multimodal Outputs -->
+  <g transform="translate(460, 60)">
+    <!-- Output 1: SEO Blog 1 -->
+    <g transform="translate(0, 0)">
+      <rect width="280" height="76" rx="12" fill="#181328" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+      <circle cx="28" cy="38" r="14" fill="rgba(139, 92, 246, 0.2)"/>
+      <text x="28" y="43" text-anchor="middle" fill="#a78bfa" font-family="Inter, sans-serif" font-size="13">✍</text>
+      <text x="54" y="32" fill="#f8fafc" font-family="Inter, sans-serif" font-size="12" font-weight="700">Educational Blog Post</text>
+      <text x="54" y="48" fill="#94a3b8" font-family="Inter, sans-serif" font-size="10">SEO Formatted &amp; Tagged</text>
+      <rect x="210" y="28" width="56" height="20" rx="10" fill="#22c55e" fill-opacity="0.2"/>
+      <text x="238" y="42" text-anchor="middle" fill="#4ade80" font-family="Inter, sans-serif" font-size="9" font-weight="700">PUBLISHED</text>
+    </g>
+
+    <!-- Output 2: Strategic Tech Analysis -->
+    <g transform="translate(0, 92)">
+      <rect width="280" height="76" rx="12" fill="#181328" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+      <circle cx="28" cy="38" r="14" fill="rgba(56, 189, 248, 0.2)"/>
+      <text x="28" y="43" text-anchor="middle" fill="#38bdf8" font-family="Inter, sans-serif" font-size="13">📊</text>
+      <text x="54" y="32" fill="#f8fafc" font-family="Inter, sans-serif" font-size="12" font-weight="700">Executive Case Study</text>
+      <text x="54" y="48" fill="#94a3b8" font-family="Inter, sans-serif" font-size="10">High-intent B2B Audience</text>
+      <rect x="210" y="28" width="56" height="20" rx="10" fill="#22c55e" fill-opacity="0.2"/>
+      <text x="238" y="42" text-anchor="middle" fill="#4ade80" font-family="Inter, sans-serif" font-size="9" font-weight="700">PUBLISHED</text>
+    </g>
+
+    <!-- Output 3: 8s Veo Social Video Reel -->
+    <g transform="translate(0, 184)">
+      <rect width="280" height="76" rx="12" fill="#181328" stroke="rgba(236, 72, 153, 0.4)" stroke-width="1.2"/>
+      <circle cx="28" cy="38" r="14" fill="rgba(236, 72, 153, 0.2)"/>
+      <text x="28" y="43" text-anchor="middle" fill="#f472b6" font-family="Inter, sans-serif" font-size="13">🎬</text>
+      <text x="54" y="32" fill="#f8fafc" font-family="Inter, sans-serif" font-size="12" font-weight="700">Veo AI Vertical Reel</text>
+      <text x="54" y="48" fill="#94a3b8" font-family="Inter, sans-serif" font-size="10">9:16 Short-form Render</text>
+      <rect x="210" y="28" width="56" height="20" rx="10" fill="#a855f7" fill-opacity="0.2"/>
+      <text x="238" y="42" text-anchor="middle" fill="#c084fc" font-family="Inter, sans-serif" font-size="9" font-weight="700">RENDERED</text>
+    </g>
+
+    <!-- Output 4: Social Threads & Captions -->
+    <g transform="translate(0, 276)">
+      <rect width="280" height="76" rx="12" fill="#181328" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+      <circle cx="28" cy="38" r="14" fill="rgba(251, 146, 60, 0.2)"/>
+      <text x="28" y="43" text-anchor="middle" fill="#fb923c" font-family="Inter, sans-serif" font-size="13">💬</text>
+      <text x="54" y="32" fill="#f8fafc" font-family="Inter, sans-serif" font-size="12" font-weight="700">Multi-Channel Posts</text>
+      <text x="54" y="48" fill="#94a3b8" font-family="Inter, sans-serif" font-size="10">Facebook, X &amp; LinkedIn</text>
+      <rect x="210" y="28" width="56" height="20" rx="10" fill="#22c55e" fill-opacity="0.2"/>
+      <text x="238" y="42" text-anchor="middle" fill="#4ade80" font-family="Inter, sans-serif" font-size="9" font-weight="700">QUEUED</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,75 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="dbGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0a14"/>
+      <stop offset="100%" stop-color="#12182c"/>
+    </linearGradient>
+    <linearGradient id="scoreG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="480" rx="20" fill="url(#dbGrad)"/>
+  <rect width="800" height="480" rx="20" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+
+  <!-- Left: Raw Lead Profile Card -->
+  <g transform="translate(60, 80)">
+    <rect width="280" height="320" rx="16" fill="#141824" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+    <text x="24" y="44" fill="#64748b" font-family="Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="0.1em">INCOMING RAW LEAD</text>
+    
+    <rect x="24" y="64" width="232" height="48" rx="8" fill="#1e2436"/>
+    <circle cx="48" cy="88" r="14" fill="#3b82f6" fill-opacity="0.2"/>
+    <text x="48" y="93" text-anchor="middle" fill="#60a5fa" font-family="Inter, sans-serif" font-size="12" font-weight="700">@</text>
+    <text x="74" y="84" fill="#f8fafc" font-family="Inter, sans-serif" font-size="12" font-weight="600">alex@enterprise.io</text>
+    <text x="74" y="100" fill="#94a3b8" font-family="Inter, sans-serif" font-size="10">Web Contact Form</text>
+
+    <!-- Raw Data list -->
+    <text x="24" y="146" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11">Company: <tspan fill="#f1f5f9">Enterprise Corp</tspan></text>
+    <text x="24" y="174" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11">Inquiry: <tspan fill="#f1f5f9">Looking for custom AI ops</tspan></text>
+    <text x="24" y="202" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11">Timestamp: <tspan fill="#f1f5f9">Just now</tspan></text>
+
+    <!-- Processing status -->
+    <rect x="24" y="240" width="232" height="42" rx="8" fill="rgba(59, 130, 246, 0.1)" stroke="rgba(59, 130, 246, 0.3)"/>
+    <circle cx="44" cy="261" r="5" fill="#38bdf8"/>
+    <text x="60" y="265" fill="#38bdf8" font-family="Inter, sans-serif" font-size="11" font-weight="600">Extracting Apollo metadata...</text>
+  </g>
+
+  <!-- Middle Arrow -->
+  <g transform="translate(370, 230)">
+    <circle cx="30" cy="10" r="24" fill="#1e1b4b" stroke="#818cf8" stroke-width="2"/>
+    <path d="M 22 10 L 38 10 M 32 4 L 38 10 L 32 16" stroke="#818cf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Right: Enriched AI Dossier Card -->
+  <g transform="translate(460, 80)">
+    <rect width="280" height="320" rx="16" fill="#151b2e" stroke="url(#scoreG)" stroke-width="1.8"/>
+    
+    <text x="24" y="44" fill="#10b981" font-family="Inter, sans-serif" font-size="11" font-weight="800" letter-spacing="0.1em">AI ENRICHED PROFILE</text>
+
+    <!-- Priority Badge -->
+    <rect x="175" y="26" width="85" height="24" rx="12" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-width="1"/>
+    <text x="217" y="42" text-anchor="middle" fill="#34d399" font-family="Inter, sans-serif" font-size="10" font-weight="800">HIGH PRIORITY</text>
+
+    <!-- Metrics -->
+    <g transform="translate(24, 70)">
+      <rect width="110" height="56" rx="8" fill="#1e263c"/>
+      <text x="12" y="22" fill="#94a3b8" font-family="Inter, sans-serif" font-size="10">Employees</text>
+      <text x="12" y="44" fill="#f8fafc" font-family="Inter, sans-serif" font-size="15" font-weight="800">12,500+</text>
+
+      <rect x="122" width="110" height="56" rx="8" fill="#1e263c"/>
+      <text x="134" y="22" fill="#94a3b8" font-family="Inter, sans-serif" font-size="10">Estimated Rev</text>
+      <text x="134" y="44" fill="#34d399" font-family="Inter, sans-serif" font-size="15" font-weight="800">$85M / yr</text>
+    </g>
+
+    <!-- AI Insights Summary -->
+    <rect x="24" y="146" width="232" height="74" rx="8" fill="#192033" stroke="rgba(255,255,255,0.06)"/>
+    <text x="36" y="168" fill="#38bdf8" font-family="Inter, sans-serif" font-size="11" font-weight="700">AI Scoring Summary:</text>
+    <text x="36" y="188" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="10">Decision maker confirmed. High</text>
+    <text x="36" y="204" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="10">fit for Enterprise Ops Tier.</text>
+
+    <!-- Auto actions dispatched -->
+    <rect x="24" y="240" width="232" height="42" rx="8" fill="#064e3b" fill-opacity="0.5" stroke="#059669" stroke-width="1"/>
+    <text x="36" y="265" fill="#a7f3d0" font-family="Inter, sans-serif" font-size="11" font-weight="600">✓ #high-prio-leads Slack alert sent</text>
+  </g>
+</svg>

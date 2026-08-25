@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304 304" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#777"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- dashboard card -->
+  <rect x="36" y="60" width="232" height="184" rx="24" fill="#101010" stroke="#8a8a8a" stroke-width="1.5"/>
+  <path d="M36 108 h232" stroke="#333" stroke-width="1.2"/>
+  <circle cx="62" cy="84" r="4.5" fill="#2e2e2e"/><circle cx="80" cy="84" r="4.5" fill="#2e2e2e"/><circle cx="98" cy="84" r="4.5" fill="#2e2e2e"/>
+  <!-- bars -->
+  <g stroke-linecap="round">
+    <path d="M78 214 v-52" stroke="#3f3f3f" stroke-width="10"/>
+    <path d="M110 214 v-84" stroke="#565656" stroke-width="10"/>
+    <path d="M142 214 v-64" stroke="#3f3f3f" stroke-width="10"/>
+    <path d="M174 214 v-100" stroke="url(#g1)" stroke-width="10" filter="url(#glow)"/>
+    <path d="M206 214 v-72" stroke="#454545" stroke-width="10"/>
+  </g>
+  <!-- trend line -->
+  <path d="M62 132 c26 -8 34 14 56 6 s30 -26 54 -22 34 18 60 8" stroke="#6e6e6e" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  <circle cx="172" cy="117" r="4" fill="url(#g1)"/>
+  <!-- magnifier -->
+  <circle cx="238" cy="238" r="26" fill="#0d0d0d" stroke="#bdbdbd" stroke-width="1.8"/>
+  <path d="M256 256 l18 18" stroke="#bdbdbd" stroke-width="3" stroke-linecap="round"/>
+  <path d="M230 240 l6 6 12 -14" stroke="url(#g1)" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
